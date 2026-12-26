@@ -6,7 +6,7 @@ author:
 date: today
 ---
 
-Welcome to our course website! Here you can find links to everything you'll need this semester:
+Welcome to our course website! Here you can find links to everything you'll need this winter session:
 
 -   The course [syllabus](https://www.jasonsbyers.com/POLS-2972Q-Winter-Syllabus/)
 

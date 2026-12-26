@@ -17,7 +17,7 @@ website:
     right: 
       - href: index.qmd
         text: Home
-      - href: https://byersjs.github.io/POLS-2972Q-Syllabus-Winter/
+      - href: https://byersjs.github.io/POLS-2972Q-Winter-Syllabus/
         text: "Syllabus"
       #- text: DASS Data
       #  menu: 
