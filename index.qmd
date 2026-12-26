@@ -1,0 +1,41 @@
+---
+title: "POLS 2972Q: Quantitative Analysis in Political Science (Winter Session)"
+author: 
+  - name: Jason Byers
+    email: jason.byers@uconn.edu
+date: today
+---
+
+Welcome to our course website! Here you can find links to everything you'll need this semester:
+
+-   The course [syllabus](https://www.jasonsbyers.com/POLS-2972Q-Winter-Syllabus/)
+
+-   Submit assignments at our course [HuskyCT page](https://huskyct.uconn.edu) (mortarboard icon in the upper right).
+
+# Course Description
+
+Scholars in political science and in disciplines across the social sciences are increasingly relying on quantitative, data-driven methods to answer important questions in their field. This course provides an introduction to the study of politics through quantitative reasoning and data analysis. Like a traditional research methods course, we will cover the fundamentals of empirical research in political science. 
+
+# Course Objectives
+
+Together, we will strive for your individual and collective success in achieving the learning outcomes of this course. At the conclusion of this course, students will be able to:
+
+-   Demonstrate knowledge of tools of descriptive statistics.
+
+-   Demonstrate knowledge of and be conversant with the application of the foundational concepts of inferential statistics.
+
+-   Apply the basic tools of descriptive and inferential statistics to do statistical analysis of problems in the fields of politics and public policy.
+
+# Course Materials
+
+To maximize access to this class, we will use some textbooks, videos, and other resources, with a focus on the following:
+
+-   Primary Text (Pollock): Pollock, Philip H., III, and Barry C. Edwards. \[2025\]. [The Essentials of Political Analysis.](https://collegepublishing.sagepub.com/products/the-essentials-of-political-analysis-7-279521?_gl=1*mokea0*_up*MQ..*_ga*NDYwMzEwMjYxLjE3OTgyNTYxMDg.*_ga_60R758KFDG*czE3OTgyNTYxMDgkbzEkZzEkdDE3OTgyNTYxMDgkajYwJGwwJGgxODk4ODAwNzQ.) 7th Edition. Sage/CQ Press.
+
+-   Online Video Lectures and Transcripts: Each module of the course has accompanying online video lessons, lecture slides, and a transcript that accompany the assigned readings from the book.
+
+**Supplemental Material** <br> On the [textbook publisher's website](https://collegepublishing.sagepub.com/products/the-essentials-of-political-analysis-7-279521?_gl=1*mokea0*_up*MQ..*_ga*NDYwMzEwMjYxLjE3OTgyNTYxMDg.*_ga_60R758KFDG*czE3OTgyNTYxMDgkbzEkZzEkdDE3OTgyNTYxMDgkajYwJGwwJGgxODk4ODAwNzQ.), the Student Resources section has helpful material, including other quizzes. You are not required to review this material. Please remember to use the Student Resources for your edition of the textbook.
+
+There are also supplemental materials for you to learn the computer programming language R as you go through the course. These materials are optional and not necessary to complete the course, though they may make the course more meaningful in the job market.
+
+The publisher website also mentions several "companions" to the textbook that use statistical analysis software. These companions are not required, and the material there is not covered in this course. These supplements may be especially challenging to complete during the short period. Nonetheless, these packages, especially the companion for the R statistical package, provide valuable practical skills in the use of statistical software.
